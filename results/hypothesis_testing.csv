@@ -1,0 +1,15 @@
+hypothesis,contrast,estimate,ci95_low,ci95_high,null,unit,evidence,bootstrap_replicates
+H1,Registered commuting / midday mean,2.446903,2.399664,2.493201,1,ratio,CI excludes null,5000
+H1,Casual commuting / midday mean,0.855081,0.823604,0.886549,1,ratio,CI excludes null,5000
+H1,Registered commute ratio / casual commute ratio,2.861604,2.772002,2.955882,1,ratio,CI excludes null,5000
+H1,Registered weekend vs weekday,-23.885190,-27.170139,-20.642540,0,% change,CI excludes null,5000
+H1,Casual weekend vs weekday,124.271104,107.853406,141.595408,0,% change,CI excludes null,5000
+H2,Registered weather reduction,41.868686,34.673288,48.246458,0,% reduction,CI excludes null,5000
+H2,Casual weather reduction,60.400783,50.895344,68.319779,0,% reduction,CI excludes null,5000
+H2,Weather reduction: casual minus registered,18.532097,11.813423,24.281646,0,percentage points,CI excludes null,5000
+H4,Total weather reduction: code 3 vs code 1,45.536351,38.373602,51.791773,0,% reduction,CI excludes null,5000
+H2,Registered season reduction (code 1 vs 3),48.911255,38.303474,58.327579,0,% reduction,CI excludes null,5000
+H2,Casual season reduction (code 1 vs 3),72.149932,62.159407,79.842005,0,% reduction,CI excludes null,5000
+H2,Season reduction: casual minus registered,23.238677,15.510478,31.287418,0,percentage points,CI excludes null,5000
+H3,Warm (0.6–0.8) vs cool (0.2–0.4),111.832288,86.306466,143.214410,0,% change,CI excludes null,5000
+H3,Hottest (0.8–1.0) vs warm (0.6–0.8),25.156254,9.672787,39.902201,0,% change,CI excludes null,5000
